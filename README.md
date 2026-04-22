@@ -1,16 +1,176 @@
-# React + Vite
+# 🎓 Student Management API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple and scalable RESTful API built with Node.js, Express, and MongoDB for managing student records.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🚀 Features
 
-## React Compiler
+* ✅ Create new student records
+* 📄 Retrieve all students or a single student
+* ✏️ Update student information
+* ❌ Delete student records
+* 🗄️ MongoDB integration using Mongoose
+* 🔗 RESTful API structure
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* **Backend:** Node.js, Express.js
+* **Database:** MongoDB
+* **ODM:** Mongoose
+
+---
+
+## 📁 Project Structure
+
+```
+student-management-api/
+│
+├── models/        # Mongoose schemas
+├── routes/        # API routes
+├── controllers/   # Business logic
+├── config/        # Database connection
+├── server.js      # Entry point
+└── package.json
+```
+
+---
+
+## ⚙️ Installation
+
+### 1. Clone the repository
+
+```
+git clone https://github.com/naptile/student-management-api.git
+cd student-management-api
+```
+
+---
+
+### 2. Install dependencies
+
+```
+npm install
+```
+
+---
+
+### 3. Setup environment variables
+
+Create a `.env` file in the root directory:
+
+```
+MONGO_URI=your_mongodb_connection_string
+PORT=5000
+```
+
+---
+
+### 4. Run the server
+
+```
+npm start
+```
+
+Or for development:
+
+```
+npm run dev
+```
+
+---
+
+## 🌐 API Endpoints
+
+### 📌 Base URL
+
+```
+http://localhost:5000/api/students
+```
+
+---
+
+### 🔹 Get all students
+
+```
+GET /api/students
+```
+
+---
+
+### 🔹 Get a single student
+
+```
+GET /api/students/:id
+```
+
+---
+
+### 🔹 Create a new student
+
+```
+POST /api/students
+```
+
+**Body:**
+
+```
+{
+  "name": "John Doe",
+  "age": 20,
+  "email": "john@gmail.com"
+}
+```
+
+---
+
+### 🔹 Update a student
+
+```
+PUT /api/students/:id
+```
+
+---
+
+### 🔹 Delete a student
+
+```
+DELETE /api/students/:id
+```
+
+---
+
+## 🧪 Testing the API
+
+You can use:
+
+* Postman
+* Thunder Client (VS Code extension)
+* cURL
+
+---
+
+## 🚀 Deployment
+
+You can deploy this API using platforms like:
+
+* Render
+* Railway
+* Heroku
+
+---
+
+
+## 👨‍💻 Author
+
+**Naptile Peter**
+
+* GitHub: https://github.com/naptile
+
+---
+
+## ⭐ Support
+
+If you like this project, give it a ⭐ on GitHub!
