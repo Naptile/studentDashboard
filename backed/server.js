@@ -11,7 +11,7 @@ const app =express();
 
 app.use(express.json());
 app.use (cors({
-origin:"http://localhost:5173",
+origin:"https://student-dashboard-two-gilt.vercel.app/",
 methods:["GET","PUT","POST","DELETE"],
 credentials:true
 }));
@@ -34,5 +34,5 @@ app.get('/', (req,res) =>{
 
 const PORT =process.env.PORT || 5000;
 
-app.listen(PORT, ()=>console.log(`server running on http://localhost:${PORT}`))
+app.listen(PORT, ()=>console.log(`server running on https://student-dashboard-two-gilt.vercel.app/:${PORT}`))
    
